@@ -1,0 +1,7 @@
+# Cache headers (Cloudflare Pages / Netlify format)
+/images/*
+  Cache-Control: public, max-age=2592000
+/media/*
+  Cache-Control: public, max-age=604800
+/*.css
+  Cache-Control: public, max-age=604800
